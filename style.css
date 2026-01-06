@@ -1,0 +1,19 @@
+@charset "UTF-8";
+
+body {
+    background-color: rgb(60, 59, 59);
+    color: rgb(255, 66, 167);
+  text-align: center;
+}
+
+h1 {
+  margin: 100vh 0;
+}
+
+#heart {
+  font-size: 80px;              /* ハートの大きさ */
+  display: inline-block;         /* transform が効くように */
+  cursor: pointer;
+  color: rgb(0, 0, 0);                    /* ハート色 */
+  text-shadow: 2px 2px 5px rgba(255, 255, 255, 0.4); /* 影 */
+}
